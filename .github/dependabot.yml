@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /conformance
+    schedule:
+      interval: weekly
+    groups:
+      conformance:
+        patterns: ["probity-records", "agent-evidence-verify"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

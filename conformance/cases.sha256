@@ -1,0 +1,2 @@
+# sha256 of the case file run.py builds from the pinned probity-records release
+d9ba864ab154b7eb4f2c6270b38da7bb4b67f70fe4c28a805710526ff20f22f3  probity-records==0.17.0 (80 cases, 16 accepted, 64 refused)
