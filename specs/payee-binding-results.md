@@ -2,7 +2,7 @@
 
 Drafted on #52 with RWA-ID (payee-name, #36). Uses the result vocabulary from #42.
 
-**Scope.** This text covers how a client reports the binding between the origin it contacted and a quoted `payTo` when more than one binding method exists. It doesn't define the methods. Payout proof (x402#4524) and payee-name (#36) keep their own specs, and any future method can join by publishing its mapping.
+**Scope.** This text covers how a client reports the binding between the origin it contacted and a quoted `payTo` when more than one binding method exists. It doesn't define the methods. Payout proof (x402-foundation/x402#4524) and payee-name (#36) keep their own specs, and any future method can join by publishing its mapping.
 
 **One result per method, in #42's words.** For each accept it checks, a verifier reports one result per binding method it ran: `bound`, `excluded` or `inconclusive`, with the method's own outcome and detail kept next to it. Results are never merged into one. The mappings:
 
